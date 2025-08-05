@@ -4,27 +4,27 @@
 @theme {
   /* Colors */
   --color-background: #ffffff;
-  --color-foreground: #171717;
-  --color-muted: #f5f5f5;
-  --color-muted-foreground: #737373;
+  --color-foreground: #1e3a8a; /* Dark Blue */
+  --color-muted: #dbeafe; /* Light Blue */
+  --color-muted-foreground: #3b82f6; /* Medium Blue */
   --color-popover: #ffffff;
-  --color-popover-foreground: #171717;
+  --color-popover-foreground: #1e3a8a; /* Dark Blue */
   --color-card: #ffffff;
-  --color-card-foreground: #171717;
-  --color-border: #e5e5e5;
-  --color-input: #e5e5e5;
-  --color-primary: #171717;
-  --color-primary-foreground: #fafafa;
-  --color-secondary: #f5f5f5;
-  --color-secondary-foreground: #171717;
-  --color-accent: #f5f5f5;
-  --color-accent-foreground: #171717;
-  --color-destructive: #ef4444;
-  --color-destructive-foreground: #fafafa;
-  --color-ring: #171717;
-  --color-success: #22c55e;
-  --color-warning: #fbbf24;
-  --color-info: #3b82f6;
+  --color-card-foreground: #1e3a8a; /* Dark Blue */
+  --color-border: #93c5fd; /* Soft Light Blue */
+  --color-input: #93c5fd; /* Soft Light Blue */
+  --color-primary: #1e3a8a; /* Dark Blue */
+  --color-primary-foreground: #eff6ff; /* Very Light Blue */
+  --color-secondary: #dbeafe; /* Light Blue */
+  --color-secondary-foreground: #1e3a8a; /* Dark Blue */
+  --color-accent: #dbeafe; /* Light Blue */
+  --color-accent-foreground: #1e3a8a; /* Dark Blue */
+  --color-destructive: #ef4444; /* Red remains same for destructive */
+  --color-destructive-foreground: #ffffff;
+  --color-ring: #1e3a8a; /* Dark Blue */
+  --color-success: #22c55e; /* Green stays for success */
+  --color-warning: #fbbf24; /* Yellow stays for warning */
+  --color-info: #3b82f6; /* Medium Blue */
 
   /* Typography */
   --font-family-sans: "Geist Sans", system-ui, -apple-system, sans-serif;
@@ -54,28 +54,28 @@
 /* Dark mode theme */
 @media (prefers-color-scheme: dark) {
   @theme {
-    --color-background: #0a0a0a;
-    --color-foreground: #fafafa;
-    --color-muted: #262626;
-    --color-muted-foreground: #a3a3a3;
-    --color-popover: #0a0a0a;
-    --color-popover-foreground: #fafafa;
-    --color-card: #0a0a0a;
-    --color-card-foreground: #fafafa;
-    --color-border: #262626;
-    --color-input: #262626;
-    --color-primary: #fafafa;
-    --color-primary-foreground: #171717;
-    --color-secondary: #262626;
-    --color-secondary-foreground: #fafafa;
-    --color-accent: #262626;
-    --color-accent-foreground: #fafafa;
-    --color-destructive: #dc2626;
-    --color-destructive-foreground: #fafafa;
-    --color-ring: #d4d4d8;
-    --color-success: #16a34a;
-    --color-warning: #f59e0b;
-    --color-info: #2563eb;
+    --color-background: #0f172a; /* Dark navy/blue-black */
+    --color-foreground: #e0e7ff; /* Light lavender-blue */
+    --color-muted: #1e293b; /* Dark slate blue */
+    --color-muted-foreground: #9ca3af; /* Soft grey-blue */
+    --color-popover: #1e293b; /* Dark slate blue */
+    --color-popover-foreground: #e0e7ff; /* Light lavender-blue */
+    --color-card: #1e293b; /* Dark slate blue */
+    --color-card-foreground: #e0e7ff; /* Light lavender-blue */
+    --color-border: #334155; /* Medium dark blue */
+    --color-input: #334155; /* Medium dark blue */
+    --color-primary: #3b82f6; /* Bright blue */
+    --color-primary-foreground: #0f172a; /* Dark navy */
+    --color-secondary: #2563eb; /* Strong blue */
+    --color-secondary-foreground: #e0e7ff; /* Light lavender-blue */
+    --color-accent: #1d4ed8; /* Royal blue */
+    --color-accent-foreground: #e0e7ff; /* Light lavender-blue */
+    --color-destructive: #ef4444; /* Vibrant red */
+    --color-destructive-foreground: #fee2e2; /* Light red */
+    --color-ring: #3b82f6; /* Bright blue */
+    --color-success: #22c55e; /* Green */
+    --color-warning: #fbbf24; /* Yellow */
+    --color-info: #60a5fa; /* Soft blue */
   }
 }
 
