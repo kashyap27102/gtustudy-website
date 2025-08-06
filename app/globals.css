@@ -54,28 +54,38 @@
 /* Dark mode theme */
 @media (prefers-color-scheme: dark) {
   @theme {
-    --color-background: #0f172a; /* Dark navy/blue-black */
-    --color-foreground: #e0e7ff; /* Light lavender-blue */
-    --color-muted: #1e293b; /* Dark slate blue */
-    --color-muted-foreground: #9ca3af; /* Soft grey-blue */
-    --color-popover: #1e293b; /* Dark slate blue */
-    --color-popover-foreground: #e0e7ff; /* Light lavender-blue */
-    --color-card: #1e293b; /* Dark slate blue */
-    --color-card-foreground: #e0e7ff; /* Light lavender-blue */
-    --color-border: #334155; /* Medium dark blue */
-    --color-input: #334155; /* Medium dark blue */
-    --color-primary: #3b82f6; /* Bright blue */
-    --color-primary-foreground: #0f172a; /* Dark navy */
-    --color-secondary: #2563eb; /* Strong blue */
-    --color-secondary-foreground: #e0e7ff; /* Light lavender-blue */
-    --color-accent: #1d4ed8; /* Royal blue */
-    --color-accent-foreground: #e0e7ff; /* Light lavender-blue */
-    --color-destructive: #ef4444; /* Vibrant red */
-    --color-destructive-foreground: #fee2e2; /* Light red */
-    --color-ring: #3b82f6; /* Bright blue */
-    --color-success: #22c55e; /* Green */
-    --color-warning: #fbbf24; /* Yellow */
-    --color-info: #60a5fa; /* Soft blue */
+    --color-background: #f9fafb; /* Soft Gray Background for brightness */
+    --color-foreground: #111827; /* Rich Charcoal Text for readability */
+
+    --color-muted: #e5e7eb; /* Light Gray for muted sections */
+    --color-muted-foreground: #6b7280; /* Neutral Gray Text on muted BG */
+
+    --color-popover: #ffffff; /* White Popover */
+    --color-popover-foreground: #1e3a8a; /* Dark Blue (consistent branding) */
+
+    --color-card: #ffffff; /* Card white */
+    --color-card-foreground: #1e3a8a; /* Dark Blue (consistency) */
+
+    --color-border: #cbd5e1; /* Muted Cool Gray border */
+    --color-input: #e0e7ff; /* Soft Indigo background for input */
+
+    --color-primary: #2563eb; /* Rich Indigo Blue */
+    --color-primary-foreground: #ffffff; /* White text on primary BG */
+
+    --color-secondary: #f1f5f9; /* Subtle Cool Gray */
+    --color-secondary-foreground: #1e3a8a; /* Brand Blue text */
+
+    --color-accent: #c7d2fe; /* Soft Indigo Accent */
+    --color-accent-foreground: #1e40af; /* Deep Indigo */
+
+    --color-destructive: #ef4444; /* Vivid Red */
+    --color-destructive-foreground: #ffffff; /* White for contrast */
+
+    --color-ring: #3b82f6; /* Bright Blue for focus rings */
+
+    --color-success: #10b981; /* Emerald Green */
+    --color-warning: #f59e0b; /* Amber Yellow */
+    --color-info: #0ea5e9; /* Sky Blue */
   }
 }
 
