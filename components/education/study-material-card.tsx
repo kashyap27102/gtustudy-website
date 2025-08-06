@@ -7,6 +7,7 @@ import {
   CardTitle,
 } from "../ui/card";
 import { BookOpen, FileText, GraduationCap, Search } from "lucide-react";
+import { CATEGORY_COLORS } from "../../lib/colors";
 
 interface StudyMaterialCardProps {
   title: string;
@@ -25,10 +26,10 @@ const typeIcons = {
 };
 
 const typeColors = {
-  notes: "bg-blue-500/10 text-blue-600",
-  papers: "bg-orange-500/10 text-orange-600",
-  solutions: "bg-green-500/10 text-green-600",
-  syllabus: "bg-purple-500/10 text-purple-600",
+  notes: `${CATEGORY_COLORS.notes.bgLight}/50 ${CATEGORY_COLORS.notes.text}`,
+  papers: `${CATEGORY_COLORS.tutorial.bgLight}/50 ${CATEGORY_COLORS.tutorial.text}`,
+  solutions: `${CATEGORY_COLORS.written.bgLight}/50 ${CATEGORY_COLORS.written.text}`,
+  syllabus: `${CATEGORY_COLORS.presentation.bgLight}/50 ${CATEGORY_COLORS.presentation.text}`,
 };
 
 export function StudyMaterialCard({

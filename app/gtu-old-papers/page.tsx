@@ -7,6 +7,7 @@ import { BranchCard } from "../../components/education/branch-card";
 import { OldPaperCard } from "../../components/education/old-paper-card";
 import { OldPapersFilters } from "../../components/education/old-papers-filters";
 import { Button } from "../../components/ui/button";
+import { BRAND_COLORS } from "../../lib/colors";
 import {
   FileText,
   GraduationCap,
@@ -127,7 +128,7 @@ export default function GTUOldPapersPage() {
   return (
     <div className="min-h-screen bg-background">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-primary/10 via-primary/5 to-background py-16 lg:py-20">
+      <section className={`${BRAND_COLORS.gradients.main} py-16 lg:py-20`}>
         <div className="container mx-auto px-4">
           <div className="text-center max-w-4xl mx-auto">
             <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium mb-6">

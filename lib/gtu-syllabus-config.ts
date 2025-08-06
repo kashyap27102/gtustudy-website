@@ -1,3 +1,5 @@
+import { CATEGORY_COLORS } from "./colors";
+
 export interface Subject {
   code: string;
   name: string;
@@ -34,7 +36,7 @@ export const GTU_SYLLABUS_CONFIG: Record<string, Branch> = {
     duration: "4 Years",
     totalSemesters: 8,
     icon: "💻",
-    color: "bg-blue-500",
+    color: CATEGORY_COLORS.notes.bg,
     semesters: [
       {
         semester: 1,
@@ -292,7 +294,7 @@ export const GTU_SYLLABUS_CONFIG: Record<string, Branch> = {
     duration: "4 Years",
     totalSemesters: 8,
     icon: "🏗️",
-    color: "bg-orange-500",
+    color: CATEGORY_COLORS.tutorial.bg,
     semesters: [
       {
         semester: 1,
@@ -399,7 +401,7 @@ export const GTU_SYLLABUS_CONFIG: Record<string, Branch> = {
     duration: "4 Years",
     totalSemesters: 8,
     icon: "⚙️",
-    color: "bg-green-500",
+    color: CATEGORY_COLORS.written.bg,
     semesters: [
       {
         semester: 1,
@@ -507,7 +509,7 @@ export const GTU_SYLLABUS_CONFIG: Record<string, Branch> = {
     duration: "4 Years",
     totalSemesters: 8,
     icon: "⚡",
-    color: "bg-yellow-500",
+    color: CATEGORY_COLORS.quick.bg,
     semesters: [
       {
         semester: 1,

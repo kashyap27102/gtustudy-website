@@ -3,6 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 import { Subject } from "../../lib/gtu-syllabus-config";
 import { BookOpen, Clock, Code } from "lucide-react";
 import { Badge } from "../ui";
+import { CATEGORY_COLORS } from "../../lib/colors";
 
 interface SubjectCardProps {
   subject: Subject;
@@ -24,11 +25,11 @@ const getTypeIcon = (type: Subject["type"]) => {
 const getTypeColor = (type: Subject["type"]) => {
   switch (type) {
     case "theory":
-      return "bg-blue-100 text-blue-800 hover:bg-blue-200";
+      return `${CATEGORY_COLORS.notes.bgLight} ${CATEGORY_COLORS.notes.text} hover:${CATEGORY_COLORS.notes.bgLight}/80`;
     case "practical":
-      return "bg-green-100 text-green-800 hover:bg-green-200";
+      return `${CATEGORY_COLORS.written.bgLight} ${CATEGORY_COLORS.written.text} hover:${CATEGORY_COLORS.written.bgLight}/80`;
     case "tutorial":
-      return "bg-purple-100 text-purple-800 hover:bg-purple-200";
+      return `${CATEGORY_COLORS.presentation.bgLight} ${CATEGORY_COLORS.presentation.text} hover:${CATEGORY_COLORS.presentation.bgLight}/80`;
     default:
       return "bg-gray-100 text-gray-800 hover:bg-gray-200";
   }

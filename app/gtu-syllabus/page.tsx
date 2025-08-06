@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { BRAND_COLORS } from "../../lib/colors";
 import {
   BookOpen,
   Download,
@@ -106,7 +107,7 @@ export default function GTUSyllabusPage() {
     return (
       <>
         {/* Branch Header */}
-        <section className="bg-gradient-to-r from-primary/10 via-primary/5 to-background">
+        <section className={BRAND_COLORS.gradients.main}>
           <div className="container mx-auto px-4 py-16">
             <div className="flex items-center gap-4 mb-6">
               <Button
