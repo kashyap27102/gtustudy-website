@@ -22,14 +22,14 @@ export function SemesterCard({ semester, branchColor }: SemesterCardProps) {
     <Card className="mb-8">
       <CardHeader className="pb-4">
         <div className="flex items-center justify-between">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-4">
             <div
-              className={`w-12 h-12 ${branchColor} rounded-lg flex items-center justify-center text-white`}
+              className={`w-12 h-12 bg-primary rounded-lg flex items-center justify-center text-white`}
             >
               <GraduationCap className="h-6 w-6" />
             </div>
             <div>
-              <CardTitle className="text-2xl">
+              <CardTitle className="text-2xl text-black">
                 Semester {semester.semester}
               </CardTitle>
               <p className="text-muted-foreground">

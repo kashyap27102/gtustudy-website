@@ -1,4 +1,4 @@
-import { CATEGORY_COLORS } from "./colors";
+import { BRAND_COLORS, CATEGORY_COLORS } from "./colors";
 
 export interface Subject {
   code: string;
@@ -6,6 +6,7 @@ export interface Subject {
   credits: number;
   type: "theory" | "practical" | "tutorial";
   description?: string;
+  link?: string; // Optional link to syllabus or resources
 }
 
 export interface Semester {
@@ -17,6 +18,7 @@ export interface Semester {
 export interface Branch {
   id: string;
   name: string;
+  slug: string;
   fullName: string;
   description: string;
   duration: string;
@@ -28,15 +30,16 @@ export interface Branch {
 
 export const GTU_SYLLABUS_CONFIG: Record<string, Branch> = {
   computer: {
-    id: "computer",
+    id: "computer-engineering",
     name: "Computer Engineering",
+    slug: "computer-engineering",
     fullName: "Bachelor of Engineering in Computer Engineering",
     description:
       "Focuses on computer systems, software development, algorithms, and emerging technologies.",
     duration: "4 Years",
     totalSemesters: 8,
     icon: "💻",
-    color: CATEGORY_COLORS.notes.bg,
+    color: BRAND_COLORS.gradients.subtle,
     semesters: [
       {
         semester: 1,
@@ -44,10 +47,11 @@ export const GTU_SYLLABUS_CONFIG: Record<string, Branch> = {
         subjects: [
           {
             code: "3110014",
-            name: "Mathematics-I",
+            name: "Mathematics - 1 (3110014)",
             credits: 5,
             type: "theory",
             description: "Calculus, Differential Equations",
+            link: "https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110014.pdf",
           },
           {
             code: "3110013",
@@ -286,8 +290,9 @@ export const GTU_SYLLABUS_CONFIG: Record<string, Branch> = {
     ],
   },
   civil: {
-    id: "civil",
+    id: "civil-engineering",
     name: "Civil Engineering",
+    slug: "civil-engineering",
     fullName: "Bachelor of Engineering in Civil Engineering",
     description:
       "Focuses on infrastructure development, construction, and environmental engineering.",
@@ -394,8 +399,9 @@ export const GTU_SYLLABUS_CONFIG: Record<string, Branch> = {
     ],
   },
   mechanical: {
-    id: "mechanical",
+    id: "mechanical-engineering",
     name: "Mechanical Engineering",
+    slug: "mechanical-engineering",
     fullName: "Bachelor of Engineering in Mechanical Engineering",
     description: "Focuses on design, manufacturing, and mechanical systems.",
     duration: "4 Years",
@@ -501,8 +507,9 @@ export const GTU_SYLLABUS_CONFIG: Record<string, Branch> = {
     ],
   },
   electrical: {
-    id: "electrical",
+    id: "electrical-engineering",
     name: "Electrical Engineering",
+    slug: "electrical-engineering",
     fullName: "Bachelor of Engineering in Electrical Engineering",
     description:
       "Focuses on electrical systems, power generation, and electronics.",
@@ -552,5 +559,18 @@ export const GTU_SYLLABUS_CONFIG: Record<string, Branch> = {
         ],
       },
     ],
+  },
+  informationTechnology: {
+    id: "information-technology",
+    name: "Information Technology",
+    slug: "information-technology",
+    fullName: "Bachelor of Engineering in Information Technology",
+    description:
+      "Focuses on software development, networking, and IT infrastructure.",
+    duration: "4 Years",
+    totalSemesters: 8,
+    icon: "🖥️",
+    semesters: [],
+    color: CATEGORY_COLORS.presentation.bg,
   },
 };

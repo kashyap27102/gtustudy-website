@@ -22,34 +22,27 @@ export function BranchCard({
   return (
     <Card
       className={`transition-all cursor-pointer hover:shadow-lg hover:-translate-y-1 ${
-        isSelected ? "ring-2 ring-primary bg-primary/5" : "hover:shadow-md"
+        isSelected
+          ? "ring-2 ring-primary bg-primary/5"
+          : "hover:shadow-md hover:ring-2 hover:ring-primary"
       }`}
       onClick={onClick}
     >
-      <CardHeader className="text-center">
-        <div
-          className={`mx-auto w-16 h-16 ${branch.color} rounded-full flex items-center justify-center text-white text-2xl mb-4`}
-        >
-          {branch.icon}
+      <CardHeader className="flex-row gap-4">
+        <div className="flex items-center justify-center">
+          <div
+            className={` w-16 h-16  bg-card rounded-full border-2 border-primary/10 flex items-center justify-center text-white text-2xl`}
+          >
+            {branch.icon}
+          </div>
         </div>
-        <CardTitle className="text-lg">{branch.name}</CardTitle>
-        <CardDescription className="text-sm">
-          {branch.description}
-        </CardDescription>
+        <div className="flex flex-col gap-1">
+          <CardTitle className="text-lg text-primary">{branch.name}</CardTitle>
+          <CardDescription className="text-sm">
+            {branch.description}
+          </CardDescription>
+        </div>
       </CardHeader>
-      <CardContent className="text-center space-y-2">
-        <div className="text-sm text-muted-foreground">
-          <div>Duration: {branch.duration}</div>
-          <div>Semesters: {branch.totalSemesters}</div>
-        </div>
-        <Button
-          variant={isSelected ? "default" : "outline"}
-          size="sm"
-          className="w-full mt-4"
-        >
-          {isSelected ? "Selected" : "View Syllabus"}
-        </Button>
-      </CardContent>
     </Card>
   );
 }
