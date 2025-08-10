@@ -12,10 +12,15 @@ export const BRAND_COLORS = {
     850: "dark:to-purple-950",
   },
 
+  background: {
+    primary: "bg-primary",
+    secondary: "bg-accent/70",
+  },
+
   // Hero gradient backgrounds
   gradients: {
     main: "bg-gradient-to-br from-indigo-50 via-blue-50 to-purple-50 dark:from-indigo-950 dark:via-blue-950 dark:to-purple-950",
-    subtle: "bg-gradient-to-br from-primary/10 via-primary/5 to-background",
+    subtle: "bg-gradient-to-br from-primary/20 via-primary/10 to-background",
     card: "bg-white/50 dark:bg-gray-900/50 backdrop-blur-sm",
   },
 };

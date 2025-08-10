@@ -10,6 +10,7 @@ import {
 import { Search, Filter, X } from "lucide-react";
 import { GTU_SYLLABUS_CONFIG } from "../../lib/gtu-syllabus-config";
 import { EXAM_SESSIONS } from "../../lib/gtu-old-papers-config";
+import { BRAND_COLORS } from "@/lib/colors";
 
 interface OldPapersFiltersProps {
   searchTerm: string;
@@ -88,7 +89,9 @@ export function OldPapersFilters({
 
       {/* Filter Controls */}
       {showFilters && (
-        <div className="p-6 bg-card rounded-lg border shadow-sm">
+        <div
+          className={`p-6 ${BRAND_COLORS.background.secondary} rounded-lg shadow-sm`}
+        >
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="space-y-2">
               <label className="block text-sm font-medium">Branch</label>

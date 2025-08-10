@@ -4,14 +4,14 @@ export interface OldPaper {
   id: string;
   subjectCode: string;
   subjectName: string;
-  examType: "summer" | "winter";
-  year: number;
   semester: number;
   branch: string;
-  fileUrl?: string;
-  fileSize?: string;
-  uploadDate: string;
-  downloadCount: number;
+  year: number;
+  paper: {
+    examType: "Winter" | "Summer";
+    year: number;
+    fileUrl: string;
+  }[];
 }
 
 export interface ExamSession {
@@ -33,204 +33,87 @@ export const EXAM_SESSIONS: ExamSession[] = [
 
 // Sample old papers data
 export const OLD_PAPERS_DATA: OldPaper[] = [
-  // Computer Engineering Papers
   {
     id: "ce-1",
-    subjectCode: "CS-201",
+    subjectCode: "311006",
     subjectName: "Data Structures",
-    examType: "winter",
-    year: 2024,
     semester: 3,
     branch: "computer",
-    fileSize: "2.5 MB",
-    uploadDate: "2024-01-15",
-    downloadCount: 1250,
+    year: 2024, // Typically use the latest or default
+    paper: [
+      {
+        examType: "Winter",
+        year: 2024,
+        fileUrl:
+          "https://drive.google.com/file/d/1FUNYrTq_4Nw1FvMtLI_dsKZGAeNTTudE/view?usp=share_link",
+      },
+      {
+        examType: "Summer",
+        year: 2022,
+        fileUrl:
+          "https://drive.google.com/file/d/1FUNYrTq_4Nw1FvMtLI_dsKZGAeNTTudE/view?usp=share_link",
+      },
+    ],
   },
   {
     id: "ce-2",
-    subjectCode: "CS-201",
-    subjectName: "Data Structures",
-    examType: "summer",
-    year: 2024,
-    semester: 3,
-    branch: "computer",
-    fileSize: "2.8 MB",
-    uploadDate: "2024-07-10",
-    downloadCount: 980,
-  },
-  {
-    id: "ce-3",
-    subjectCode: "CS-301",
-    subjectName: "Analysis and Design of Algorithms",
-    examType: "winter",
-    year: 2024,
-    semester: 4,
-    branch: "computer",
-    fileSize: "3.2 MB",
-    uploadDate: "2024-01-20",
-    downloadCount: 850,
-  },
-  {
-    id: "ce-4",
-    subjectCode: "CS-302",
+    subjectCode: "311008",
     subjectName: "Database Management Systems",
-    examType: "winter",
-    year: 2024,
     semester: 4,
     branch: "computer",
-    fileSize: "2.9 MB",
-    uploadDate: "2024-01-18",
-    downloadCount: 920,
-  },
-  {
-    id: "ce-5",
-    subjectCode: "MA-101",
-    subjectName: "Mathematics-I",
-    examType: "winter",
     year: 2024,
-    semester: 1,
-    branch: "computer",
-    fileSize: "3.5 MB",
-    uploadDate: "2024-01-12",
-    downloadCount: 1500,
+    paper: [
+      {
+        examType: "Winter",
+        year: 2024,
+        fileUrl: "https://example.com/ce-2-winter.pdf",
+      },
+    ],
   },
-  {
-    id: "ce-6",
-    subjectCode: "MA-101",
-    subjectName: "Mathematics-I",
-    examType: "summer",
-    year: 2024,
-    semester: 1,
-    branch: "computer",
-    fileSize: "3.1 MB",
-    uploadDate: "2024-07-05",
-    downloadCount: 1320,
-  },
-  {
-    id: "ce-7",
-    subjectCode: "CS-203",
-    subjectName: "Object Oriented Programming",
-    examType: "winter",
-    year: 2023,
-    semester: 3,
-    branch: "computer",
-    fileSize: "2.7 MB",
-    uploadDate: "2023-12-15",
-    downloadCount: 1100,
-  },
-  {
-    id: "ce-8",
-    subjectCode: "CS-304",
-    subjectName: "Computer Networks",
-    examType: "summer",
-    year: 2023,
-    semester: 4,
-    branch: "computer",
-    fileSize: "3.4 MB",
-    uploadDate: "2023-08-20",
-    downloadCount: 780,
-  },
-
-  // Mechanical Engineering Papers
   {
     id: "me-1",
-    subjectCode: "ME-101",
+    subjectCode: "3110001",
     subjectName: "Basic Mechanical Engineering",
-    examType: "winter",
-    year: 2024,
     semester: 1,
     branch: "mechanical",
-    fileSize: "2.8 MB",
-    uploadDate: "2024-01-15",
-    downloadCount: 650,
-  },
-  {
-    id: "me-2",
-    subjectCode: "ME-102",
-    subjectName: "Engineering Graphics",
-    examType: "summer",
     year: 2024,
-    semester: 2,
-    branch: "mechanical",
-    fileSize: "4.1 MB",
-    uploadDate: "2024-07-12",
-    downloadCount: 720,
+    paper: [
+      {
+        examType: "Winter",
+        year: 2024,
+        fileUrl: "https://example.com/me-1-winter.pdf",
+      },
+    ],
   },
-  {
-    id: "me-3",
-    subjectCode: "MA-101",
-    subjectName: "Mathematics-I",
-    examType: "winter",
-    year: 2024,
-    semester: 1,
-    branch: "mechanical",
-    fileSize: "3.5 MB",
-    uploadDate: "2024-01-12",
-    downloadCount: 890,
-  },
-
-  // Civil Engineering Papers
   {
     id: "cv-1",
-    subjectCode: "CE-101",
+    subjectCode: "3110002",
     subjectName: "Basic Civil Engineering",
-    examType: "winter",
-    year: 2024,
     semester: 1,
     branch: "civil",
-    fileSize: "3.0 MB",
-    uploadDate: "2024-01-14",
-    downloadCount: 580,
-  },
-  {
-    id: "cv-2",
-    subjectCode: "CE-102",
-    subjectName: "Engineering Mechanics",
-    examType: "summer",
     year: 2024,
-    semester: 2,
-    branch: "civil",
-    fileSize: "3.3 MB",
-    uploadDate: "2024-07-08",
-    downloadCount: 640,
+    paper: [
+      {
+        examType: "Winter",
+        year: 2024,
+        fileUrl: "https://example.com/cv-1-winter.pdf",
+      },
+    ],
   },
-  {
-    id: "cv-3",
-    subjectCode: "MA-101",
-    subjectName: "Mathematics-I",
-    examType: "winter",
-    year: 2024,
-    semester: 1,
-    branch: "civil",
-    fileSize: "3.5 MB",
-    uploadDate: "2024-01-12",
-    downloadCount: 750,
-  },
-
-  // Electrical Engineering Papers
   {
     id: "ee-1",
-    subjectCode: "EE-101",
+    subjectCode: "3110003",
     subjectName: "Basic Electrical Engineering",
-    examType: "winter",
-    year: 2024,
     semester: 1,
     branch: "electrical",
-    fileSize: "2.9 MB",
-    uploadDate: "2024-01-16",
-    downloadCount: 690,
-  },
-  {
-    id: "ee-2",
-    subjectCode: "MA-101",
-    subjectName: "Mathematics-I",
-    examType: "summer",
     year: 2024,
-    semester: 1,
-    branch: "electrical",
-    fileSize: "3.1 MB",
-    uploadDate: "2024-07-05",
-    downloadCount: 820,
+    paper: [
+      {
+        examType: "Winter",
+        year: 2024,
+        fileUrl: "https://example.com/ee-1-winter.pdf",
+      },
+    ],
   },
 ];
 
@@ -248,14 +131,14 @@ export function getPapersBySemester(
   );
 }
 
-export function getPapersByExamType(
-  branchId: string,
-  examType: "summer" | "winter"
-): OldPaper[] {
-  return OLD_PAPERS_DATA.filter(
-    (paper) => paper.branch === branchId && paper.examType === examType
-  );
-}
+// export function getPapersByExamType(
+//   branchId: string,
+//   examType: "summer" | "winter"
+// ): OldPaper[] {
+//   return OLD_PAPERS_DATA.filter(
+//     (paper) => paper.branch === branchId && paper.examType === examType
+//   );
+// }
 
 export function getPapersByYear(branchId: string, year: number): OldPaper[] {
   return OLD_PAPERS_DATA.filter(

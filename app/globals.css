@@ -3,31 +3,41 @@
 /* Tailwind v4 Theme Configuration */
 @theme {
   /* Colors */
-  --color-background: #ffffff;
-  --color-foreground: #1e3a8a; /* Dark Blue */
-  --color-muted: #dbeafe; /* Light Blue */
-  --color-muted-foreground: #3b82f6; /* Medium Blue */
-  --color-popover: #ffffff;
-  --color-popover-foreground: #1e3a8a; /* Dark Blue */
-  --color-card: #ffffff;
-  --color-card-foreground: #1e3a8a; /* Dark Blue */
-  --color-border: #93c5fd; /* Soft Light Blue */
-  --color-input: #93c5fd; /* Soft Light Blue */
-  --color-primary: #1e3a8a; /* Dark Blue */
-  --color-primary-foreground: #eff6ff; /* Very Light Blue */
-  --color-secondary: #dbeafe; /* Light Blue */
-  --color-secondary-foreground: #1e3a8a; /* Dark Blue */
-  --color-accent: #dbeafe; /* Light Blue */
-  --color-accent-foreground: #1e3a8a; /* Dark Blue */
-  --color-destructive: #ef4444; /* Red remains same for destructive */
-  --color-destructive-foreground: #ffffff;
-  --color-ring: #1e3a8a; /* Dark Blue */
-  --color-success: #22c55e; /* Green stays for success */
-  --color-warning: #fbbf24; /* Yellow stays for warning */
-  --color-info: #3b82f6; /* Medium Blue */
+  --color-background: #f9fafb; /* Soft Gray Background for brightness */
+  --color-foreground: #111827; /* Rich Charcoal Text for readability */
+
+  --color-muted: #e5e7eb; /* Light Gray for muted sections */
+  --color-muted-foreground: #6b7280; /* Neutral Gray Text on muted BG */
+
+  --color-popover: #ffffff; /* White Popover */
+  --color-popover-foreground: #1e3a8a; /* Dark Blue (consistent branding) */
+
+  --color-card: #ffffff; /* Card white */
+  --color-card-foreground: #1e3a8a; /* Dark Blue (consistency) */
+
+  --color-border: #cbd5e1; /* Muted Cool Gray border */
+  --color-input: #e0e7ff; /* Soft Indigo background for input */
+
+  --color-primary: #2563eb; /* Rich Indigo Blue */
+  --color-primary-foreground: #ffffff; /* White text on primary BG */
+
+  --color-secondary: #f1f5f9; /* Subtle Cool Gray */
+  --color-secondary-foreground: #1e3a8a; /* Brand Blue text */
+
+  --color-accent: #c7d2fe; /* Soft Indigo Accent */
+  --color-accent-foreground: #1e40af; /* Deep Indigo */
+
+  --color-destructive: #ef4444; /* Vivid Red */
+  --color-destructive-foreground: #ffffff; /* White for contrast */
+
+  --color-ring: #3b82f6; /* Bright Blue for focus rings */
+
+  --color-success: #10b981; /* Emerald Green */
+  --color-warning: #f59e0b; /* Amber Yellow */
+  --color-info: #0ea5e9; /* Sky Blue */
 
   /* Typography */
-  --font-family-sans: "Geist Sans", system-ui, -apple-system, sans-serif;
+  --font-family-sans: "Inter", system-ui, -apple-system, sans-serif;
   --font-family-mono: "Geist Mono", ui-monospace, "SF Mono", Consolas, monospace;
 
   /* Spacing & Layout */
